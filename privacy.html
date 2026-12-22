@@ -20,9 +20,9 @@
 
 <section id="zh" lang="zh-CN">
 <h1>腕腕心情隐私政策</h1>
-<p class="meta">生效日期：2026 年 12 月 13 日 · 开发者：曹继龙（个人开发者）</p>
+<p class="meta">生效日期：2026 年 12 月 22 日 · 开发者：曹继龙（个人开发者）</p>
 
-<p>腕腕心情是一个在 iPhone 和 Apple Watch 上查看身体状态的 App。我们的原则是：<strong>健康数值只在你的设备上计算。我们没有自己的服务器，不收集、不出售健康数据，也读不到你的 iCloud。</strong>只有你自己打开好友并勾选之后，几句文字状态才会加密放进 iCloud，只有这位好友能解开。</p>
+<p>腕腕心情是一个在 iPhone 和 Apple Watch 上查看身体状态的 App。我们的原则是：<strong>健康数值只在你的设备上计算，不会上传到任何服务器。我们不收集、不出售健康数据，也读不到你的 iCloud。</strong>只有你自己打开好友并勾选之后，几句文字状态才会加密放进 iCloud，只有这位好友能解开。</p>
 
 <h2>1. 我们读取哪些数据</h2>
 <p>在你同意后，腕腕心情通过 Apple「健康」（HealthKit）读取以下数据。其中健康数据和运动路线属于敏感个人信息，只在你的设备上处理：</p>
@@ -48,7 +48,7 @@
 <ul>
   <li>所有计算都在你的 iPhone 和 Apple Watch 上完成；</li>
   <li>计算结果和你的设置保存在设备本地，供 App、小组件和表盘显示。iPhone 和 Apple Watch 之间通过系统的 WatchConnectivity 直接传输；</li>
-  <li>睡眠时长、心率、HRV、步数、运动记录这些健康数值不会发送到我们这里（我们没有服务器），也不会上传；</li>
+  <li>睡眠时长、心率、HRV、步数、运动记录这些健康数值不会发送到我们这里，也不会上传；</li>
   <li>身体预警问「你自己感觉怎么样」时，你选的回答（没事、有点累、喝了酒、生病了）连同日期只保存在你的 iPhone 上，用来调整之后提醒的早晚，并在下次信号差不多时告诉你上次是哪天。它不会写入「健康」，不会分享给好友，也不会上传；</li>
   <li>心意和关系：腕腕心情用上面已经读取的记录（当天有没有记录、睡没睡够你的睡眠目标、呼吸练习、步数、锻炼分钟数、休息模式和身体明显很累的日子），在本机算出每天攒下几份心意，以及你和小团子的关系等级。心意记录只存在设备上，在你的 iPhone 和 Apple Watch 之间同步，不会上传。好友和小组只能看到第 4 节写的那几样，看不到心意从哪里来、有多少；</li>
   <li>在 Apple Watch 上做的呼吸练习，什么时候做的、做了多久会存在手表上，并同步到 iPhone，用来攒心意、长花园和计入小实验，不会上传；</li>
@@ -99,8 +99,19 @@
   <li>不要求注册账号。好友使用你已经登录的 iCloud，不用另外注册。</li>
 </ul>
 
-<h2>8. 会员订阅</h2>
-<p>会员为自动续期的年订阅，通过 Apple 的 App Store 购买和续订。我们只从系统获得是否有效、到期时间这类购买状态，拿不到你的姓名、Apple ID 或付款信息。管理或取消订阅，请前往 iPhone「设置」→ 你的名字 →「订阅」。</p>
+<h2>8. 会员、推荐码和优惠价</h2>
+<p>会员有自动续期的年订阅和一次买断的终身会员，都通过 Apple 的 App Store 购买。我们只从系统获得是否有效、到期时间这类购买状态，拿不到你的姓名、Apple ID 或付款信息。管理或取消订阅，请前往 iPhone「设置」→ 你的名字 →「订阅」。</p>
+<p>腕腕心情有推荐码、新人价和朋友价。这部分要用到我们在 feiwan.top 的服务器（位于中国大陆），它只处理下面这些，不含任何健康数据：</p>
+<ul>
+  <li>Apple 为这次下载签发的 App 交易信息（AppTransaction）。服务器用 Apple 的证书核对签名，保存其中的匿名交易编号、首次下载日期、App 版本和下载平台等下载信息，用来认出同一个人、判断新人价还在不在时限内、排查问题。它不含你的名字和 Apple ID；</li>
+  <li>你的 App Store 国家或地区，用来按当地货币显示价格、了解用户来自哪些地区，会保存最近一次的；</li>
+  <li>你的推荐码、谁填了谁的推荐码和填写时间，用来记推荐人数、解锁优惠价。填码时的 IP 地址用来发现刷单，30 天后清除，数据库备份里最多再留 14 天；</li>
+  <li>发给你的 Apple 优惠码，以及 Apple 提供的会员购买记录（买了哪个会员、用了哪个优惠、价格、时间，以及续订、到期和退款），用来知道优惠码有没有被用掉、处理购买问题；</li>
+  <li>服务器的访问日志，包括请求的 IP 地址和时间，用来排查故障和防止滥用，存到一定大小后旧的会自动删除；</li>
+  <li>你哪天看到过首页的福利卡片、打开过推荐页或分享页、点过分享推荐码，每样每天只记一次「有」，不记次数和内容，用来看活动效果；</li>
+  <li>这些记录不用于广告，不提供给任何人。想删除的话，发邮件告诉我们你的推荐码。</li>
+</ul>
+<p>分享领会员：你发邮件参加时，我们会收到你的邮箱地址，以及你写的帖子链接、主页链接和附上的主页截图，只用来核对点赞和发兑换码，活动结束后删除。</p>
 
 <h2>9. 通知</h2>
 <p>压力提醒、身体预警、早晚简报和每周简报、里程碑这些提醒在 App 设置里默认打开，喝水提醒默认关闭。只有你在系统弹窗里允许腕腕心情发送通知之后，iPhone 和 Apple Watch 才会真的提醒你。所有通知都由你的 iPhone 或 Apple Watch 本地生成，内容不会经过我们。好友提醒里真正的文字，也是设备取到 iCloud 里的加密内容、在本机解密后才生成的。你可以在 App 设置里逐项关闭，也可以在 iPhone「设置」→「通知」里全部关闭。</p>
@@ -121,7 +132,7 @@
 <p>腕腕心情不面向 14 周岁以下的儿童。未满 18 周岁的用户，请在监护人同意下使用。</p>
 
 <h2>13. 政策变更</h2>
-<p>如果本政策有实质变化，我们会更新本页的生效日期。本次变更：「数据存在哪里」写明手表上的呼吸练习会同步到 iPhone，腕腕记得的事和身体性格的变化记录只存在本机；好友看到的身体性格会注明是自测、初见还是正式结果；睡眠记录里的时区也用来按当地时间显示入睡和醒来。</p>
+<p>如果本政策有实质变化，我们会更新本页的生效日期。本次变更：新增第 8 节里推荐码、新人价、朋友价和分享领会员用到的服务器和数据；健康数值仍然只在设备上计算，不会上传。</p>
 
 <h2>14. 联系我们</h2>
 <p>有任何问题，请发邮件到 <a href="mailto:358136684@qq.com">358136684@qq.com</a>，我们会在 15 个工作日内回复。</p>
@@ -131,9 +142,9 @@
 
 <section id="en" lang="en">
 <h1>Wrist Mood Privacy Policy</h1>
-<p class="meta">Effective date: December 13, 2026 · Developer: Jilong Cao (individual developer)</p>
+<p class="meta">Effective date: December 22, 2026 · Developer: Jilong Cao (individual developer)</p>
 
-<p>Wrist Mood is an app for understanding your body on iPhone and Apple Watch. Our principle is simple: <strong>health numbers are processed only on your devices. We run no servers of our own, we do not sell health data, and we cannot read your iCloud.</strong> Only after you turn on Friends and choose what to share does a short written status go into iCloud, encrypted so only that friend can read it.</p>
+<p>Wrist Mood is an app for understanding your body on iPhone and Apple Watch. Our principle is simple: <strong>health numbers are processed only on your devices and never uploaded to any server. We do not collect or sell health data, and we cannot read your iCloud.</strong> Only after you turn on Friends and choose what to share does a short written status go into iCloud, encrypted so only that friend can read it.</p>
 
 <h2>1. Data we read</h2>
 <p>With your permission, Wrist Mood reads the following from Apple Health (HealthKit). Health data and workout routes are sensitive, and they are processed only on your devices:</p>
@@ -159,7 +170,7 @@
 <ul>
   <li>All calculations run on your iPhone and Apple Watch;</li>
   <li>Results and your settings are stored locally on the device for the app, widgets and watch complications. iPhone and Apple Watch exchange them directly through the system's WatchConnectivity;</li>
-  <li>Health numbers such as sleep duration, heart rate, HRV, step counts and workout records are never sent to us (we have no servers) and are not uploaded;</li>
+  <li>Health numbers such as sleep duration, heart rate, HRV, step counts and workout records are never sent to us and are not uploaded;</li>
   <li>When a body alert asks how you feel, your answer (Fine, A bit tired, Had a drink or Sick) and its date are kept only on your iPhone. They adjust how early later alerts come, and let the app tell you when it last looked like this. They are not written to Health, not shared with friends and not uploaded;</li>
   <li>Hearts &amp; bond: from the records listed above (whether there was a record that day, whether you met your own sleep goal, breathing sessions, steps, exercise minutes, Rest Mode and days your body was clearly strained), the device works out how many hearts you saved up each day and your bond level with your mascot. The hearts record stays on your devices and is synced between your iPhone and Apple Watch; it is not uploaded. Friends and groups see only what section 4 lists, never where your hearts came from or how many there are;</li>
   <li>Breathing sessions you do on Apple Watch (when and how long) are kept on the watch and synced to your iPhone, where they count toward hearts, the garden and experiments. They are not uploaded;</li>
@@ -210,8 +221,19 @@
   <li>We don't require an account. Friends uses the iCloud account you are already signed into.</li>
 </ul>
 
-<h2>8. Subscription</h2>
-<p>Membership is an auto-renewable annual subscription, purchased and renewed through Apple's App Store. We receive only purchase status, such as whether it is active and when it expires. We never see your name, Apple ID or payment details. To manage or cancel, go to iPhone Settings → your name → Subscriptions.</p>
+<h2>8. Membership, referral codes and offers</h2>
+<p>Membership is an auto-renewable annual subscription or a one-time lifetime purchase, both through Apple's App Store. We receive only purchase status, such as whether it is active and when it expires. We never see your name, Apple ID or payment details. To manage or cancel, go to iPhone Settings → your name → Subscriptions.</p>
+<p>Wrist Mood offers referral codes, a new-user price and a friend price. These use our server at feiwan.top, located in mainland China, which handles only the following and never any health data:</p>
+<ul>
+  <li>The app transaction Apple signs for your download (AppTransaction). The server checks Apple's signature and keeps its anonymous transaction ID, first download date and other download details such as app version and platform, to recognize the same person, tell whether the new-user price is still open and fix problems. It contains neither your name nor your Apple ID;</li>
+  <li>Your App Store country or region, to show prices in your currency and see which regions people use the app in; the most recent one is stored;</li>
+  <li>Your referral code, whose code someone entered and when, to count referrals and unlock offers. The IP address used to enter a code is kept for 30 days to spot abuse, then cleared; database backups may hold it for up to 14 more days;</li>
+  <li>The Apple offer codes given to you, and the membership purchase records Apple provides (which membership, which offer, price and time, plus renewals, expiry and refunds), to know whether a code was used and to help with purchase problems;</li>
+  <li>Server access logs, including the IP address and time of each request, to fix faults and prevent abuse; the oldest entries are deleted automatically once the logs reach a set size;</li>
+  <li>On which days you saw the perks card on the home page, opened the referral or sharing page, or shared your referral code: each is recorded at most once a day as a yes, without counts or content, to see how the activities do;</li>
+  <li>None of this is used for advertising or given to anyone. To have it deleted, email us your referral code.</li>
+</ul>
+<p>Sharing for membership: when you take part by email, we receive your email address and the post link, profile link and profile screenshot you send, used only to check likes and send the code, and deleted after the activity ends.</p>
 
 <h2>9. Notifications</h2>
 <p>Stress reminders, body alerts, the morning, evening and weekly briefs, and milestones are on by default in the app's settings; water reminders are off by default. Your iPhone and Apple Watch only alert you after you allow Wrist Mood to send notifications when the system asks. All notifications are created locally on your iPhone or Apple Watch and never pass through us. The real words of a friend alert are also created on the device, after it fetches the encrypted iCloud content and decrypts it. You can turn each one off in the app's settings, or all of them in iPhone Settings → Notifications.</p>
@@ -232,7 +254,7 @@
 <p>Wrist Mood is not intended for children under 14. Users under 18 should use it with a parent's or guardian's consent.</p>
 
 <h2>13. Changes to this policy</h2>
-<p>If this policy changes materially, we update the effective date on this page. This update explains under where data is stored that breathing sessions on Apple Watch are synced to iPhone, and that what your mascot remembers and your body type history stay on your devices; notes that the body type friends see is marked as from the quiz, a first look or a settled result; and adds that the time zone in sleep records is also used to show bed and wake times in local time.</p>
+<p>If this policy changes materially, we update the effective date on this page. This update adds, in section 8, the server and data used for referral codes, the new-user and friend prices, and sharing for membership; health numbers are still processed only on your devices and never uploaded.</p>
 
 <h2>14. Contact</h2>
 <p>For any questions, email <a href="mailto:358136684@qq.com">358136684@qq.com</a>. We reply within 15 working days.</p>
